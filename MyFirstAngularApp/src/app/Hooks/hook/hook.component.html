@@ -1,0 +1,14 @@
+
+<p>hook works!</p>
+<!-- <app-hook-child></app-hook-child> -->
+<p>color is :{{color}}</p> 
+
+ color<input type="text" [(ngModel)]="color"/> <br>
+ name <input type="text"[(ngModel)]="prodouct.Pname"><br>
+  price <input type="text"[(ngModel)]="prodouct.price">
+
+ <br>
+
+<app-hook-child [colparent]="color"[parentproduct]="prodouct">
+    <h1 #heading>Product Details </h1>
+</app-hook-child>

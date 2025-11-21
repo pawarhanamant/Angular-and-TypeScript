@@ -1,0 +1,22 @@
+<p>user works!</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr class="table-dark">
+            <td>Userid</td> <td>name</td> <td>username</td> <td>email</td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let user of Users">
+         <td>{{user.id}}</td>
+         <td>{{user.name}}</td>
+         <td>{{user.username}}</td>
+         <td>{{user.email}}</td>
+        </tr>
+    </tbody>
+</table>
+
+<div *ngIf="Users.length==0" class="alert alert-warning">
+    <p>{{ message}}</p>
+
+</div>

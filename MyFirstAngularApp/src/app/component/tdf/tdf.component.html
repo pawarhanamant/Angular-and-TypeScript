@@ -1,0 +1,60 @@
+<h1> Template Forms</h1>
+
+<form #myForm="ngForm" (ngSubmit)="savedata(myForm)">
+    <div>
+        <label>first Name</label>
+        <input type="text" name="FirstName" ngModel required minlength="2" />
+
+        <span class="text-danger" *ngIf="myForm.controls['FirstName'].touched && 
+        myForm.controls['FirstName'].errors?.['required']">plz enter Last name</span>
+
+        <span class="text-danger" *ngIf="myForm.controls['FirstName'].touched &&
+         myForm.controls['FirstName'].errors?.['minlength']">first Name is 2 carecters</span>
+
+    </div>
+    <br>
+    <div>
+        <label>Last Name</label>
+        <input type="text" name="LastName" ngModel required maxlength='6' />
+
+        <span class="text-danger" *ngIf="myForm.controls['LastName'].touched && 
+        myForm.controls['LastName'].errors?.['required']">plz enter Last name</span>
+
+        <span class="text-danger" *ngIf="myForm.controls['LastName'].touched && 
+        myForm.controls['LastName'].errors?.['maxlength']">Last Name charecters is not more than 6</span>
+
+    </div>
+    <br>
+    <div>
+        <label>Email</label>
+        <input type="text" name="Email" ngModel required />
+        <span class="text-danger" *ngIf="myForm.controls['Email'].touched && myForm.controls['Email'].invalid">plz enter
+            email name</span>
+    </div>
+    <br>
+    <div class="mx-5" ngModelGroup="Address">
+        <h1>Address</h1>
+        <div>
+            <label> LineNumber</label>
+            <input type="text" name="LineNumber" ngModel>
+        </div>
+        <br>
+        <div>
+            <label>Street</label>
+            <input type="text" name="Street" ngModel>
+        </div>
+    <br>
+    <div>
+        <label>Village</label>
+        <input type="text" name="Village" ngModel>
+    </div>
+    </div>
+    <br>
+    <div>
+        <input type="submit" value="save form">
+    </div>
+</form>
+{{myForm.value | json}}
+<div>Is Valid :{{myForm.valid}}</div>
+<div>Is InValid :{{myForm.invalid}}</div>
+<div>is Village :{{myForm.value.Address.Village}}</div>

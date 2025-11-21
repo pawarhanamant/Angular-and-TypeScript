@@ -1,0 +1,18 @@
+<div>
+    <p>Parent component</p>
+    <p>Parent component data:{{name}}</p>
+    <app-child [parent]="name"(SendData)="resevedata($event)"#child></app-child>
+    <p> From child component :{{fromchild}}</p>
+    
+    <hr>
+  color :<input type="text" [(ngModel)]="bgcolor"/>
+  <p>blockground color :{{bgcolor}} </p>
+    <h1 #heading> heading tag </h1>
+    <p #para>First paragraph</p>
+    <p #para>Second paragraph</p>
+    
+    <input type="button" value="increment"(click)="inc()">
+        <input type="button" value="deccrement"(click)="dec()">
+
+
+</div>

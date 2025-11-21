@@ -1,0 +1,17 @@
+<h1>nested component</h1>
+<div class="container">
+    <p> parent </p>
+    <p> parent data : {{name}}</p>
+    <br>
+     parent data : <input type="text" [(ngModel)]="senddate">
+     parent data : {{senddate}}
+     <br>
+    <input type="button" value="send to child"(click)="senddatafun()">
+
+    <app-child [parent]="name" [second]="recivedata" (childdata)="recivedataa($event)"></app-child>
+
+     <p>
+          from child : {{messagefromchild}}
+     </p>
+
+</div>

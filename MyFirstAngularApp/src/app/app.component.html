@@ -1,0 +1,81 @@
+<!-- <h1> This is simple Angular folder</h1>
+
+<app-test></app-test>
+
+<p>name :{{ name }} </p>
+
+<input type="text" [value]="name"/> <br> <br>
+<input type="text" value="{{name}}">
+
+<button [disabled]="isDisabled"> i am button </button>
+
+
+<button (click)="incriment()"> button </button>
+<p> counter:{{counter}}</p>
+
+ <input type="text"[value]="des"/> <br> <br> <hr> -->
+<!-- <input type="text" value="{{des}}"><br> 
+ <input type="text" [(ngModel)]="des"><br>
+
+<p> counter:{{des}}</p>
+
+
+<app-homea></app-homea>
+
+<hr>
+<hr>
+<p appHighlight="red">this si custome </p>
+<br>
+<p>this is second  custome </p>
+<hr>
+<p>name :{{name | uppercase}}</p>
+
+<h2>Today is: {{ today | date:'short' }}</h2>
+<h2> fess is :{{fees |currency }}</h2>
+<h2> fess is :{{fees |currency :'USD':'code' }}</h2>
+<h2> fess is :{{fees |currency :'USD':'symbol' }}</h2>
+<h2> fess is :{{fees |squre }}</h2>  -->
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" routerLink="homea">Home A</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="Vhaash">Vhaash</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="parent">Parent</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="child">Child</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="Stu">Student</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="hooc">Hooks</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="tdf">tdf</a>
+        </li>
+
+         <li class="nav-item">
+          <a class="nav-link" routerLink="Reactive">Reactive</a>
+        </li>
+
+
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+
+<h1>Routing</h1>
+<router-outlet></router-outlet>

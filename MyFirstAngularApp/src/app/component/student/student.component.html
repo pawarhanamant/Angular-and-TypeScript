@@ -1,0 +1,13 @@
+<!-- <h1>Batch 25</h1> -->
+ <div class="col-6">
+ <ng-content select=".Header"></ng-content>
+<ul class="list-group">
+    <li *ngFor="let stu of Students" 
+    class="list-group-item">
+        {{stu.sname}} 
+        <span class="badge bg-primary float-end"> {{stu.SMobile}}</span>
+
+    </li>
+</ul>
+ <ng-content select=".Footer"></ng-content>
+</div>

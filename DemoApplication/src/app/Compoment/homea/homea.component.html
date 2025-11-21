@@ -1,0 +1,43 @@
+<p class="p">This is HOMEA Component</p>
+<!-- <app-root></app-root> -->
+ <app-Dtest></app-Dtest>
+ <p>name:{{name}} </p>
+ <hr>
+ <button [disabled]="isDesable"> this is button </button>
+<hr>
+<p>count:{{count}}</p>
+<button (click)="increment()"> Click me </button>
+<hr>
+<input [(ngModel)]="demo">
+<p>text:{{demo}}</p>
+<hr>
+<p [ngStyle]="Styling"> Hello</p>
+<br>
+<p [ngClass]="classes"> this  is ng class</p>
+<hr>
+<!-- <p *ngIf="isVisablal"> this is ngIf</p> -->
+<br>
+<p *ngIf="isVisablal;else notAdmin"> welcome Admin</p>
+<ng-template #notAdmin>
+  <p>You are not an Admin</p>
+</ng-template>
+
+<p *ngIf="IsAdmin;then yes;else not"></p>
+<ng-template #yes>
+  <p>You are Admin of Page</p>
+</ng-template>
+<ng-template #not>
+  <p>You are not an Admin of Page</p>
+</ng-template>
+
+<div [ngSwitch]="color">
+<p *ngSwitchCase="'red'">Love</p>
+<p *ngSwitchCase="'green'"> Nisrag</p>
+<p *ngSwitchCase="'white'"> Shanti</p>
+<p *ngSwitchDefault> No color</p>
+
+
+</div>
+
+<hr>
+<p appMyDirective> Custome directive</p>

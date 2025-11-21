@@ -1,0 +1,37 @@
+<!-- <p>homea works!</p>
+
+ <p [style.background]="bgColor"> HOME PAGE</p> 
+<p [ngStyle]="styling">HOME PAGE</p>
+
+<p [ngClass] ="classes">Class directive</p> -->
+<hr>
+<hr>
+<p *ngIf="IsVisebal">first sentence</p>
+<p *ngIf="color=='white'">second sentence</p>
+
+<h1 *ngIf="color=='white';else opposite">Color is white</h1>
+
+<br>
+<ng-template #opposite>
+    <h1> Color is not white</h1>
+</ng-template>
+
+<div [ngSwitch]="color">
+    <p *ngSwitchCase="'red'">Symbol of Love</p>
+    <p *ngSwitchCase="'white'">Shantatiche Prati</p>
+    <p *ngSwitchCase="'green'">Nisarg</p>
+    <p *ngSwitchDefault>No Sing for this Color</p>
+
+</div>
+<div *ngIf="names.length > 0;else noStudent ">
+<ol>
+    <li *ngFor=' let name of names '>
+        {{name}}
+    </li>
+</ol>
+</div>
+<ng-template #noStudent>
+   <h1>NO Student here</h1>
+</ng-template>
+
+<button class="btn btn-success"(click)="nagavtion()"> parent Button </button>

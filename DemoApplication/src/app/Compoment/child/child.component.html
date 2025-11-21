@@ -1,0 +1,9 @@
+<div>
+    <h1>Child</h1>
+    <p>data from parent : {{parent}}</p> <br>
+  <p>data from parent : {{second}}</p>
+  <p> <input type="text"[(ngModel)]="toParent" (keyup)="senddataturant()"></p>
+  <p>
+    <input type="button" value="toparent()"(click)="toparent()">
+  </p>
+</div>

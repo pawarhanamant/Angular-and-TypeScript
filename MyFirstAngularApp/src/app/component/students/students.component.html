@@ -1,0 +1,16 @@
+<h1>Student info</h1>
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>RollNUmber</th> <th>Name</th> <th>City</th> <th>Batch</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let s of student">
+            <td>{{s.Rollnumber}}</td>
+            <td><a [routerLink]="['/StuDel',s.Rollnumber]">{{s.sname}}</a></td>
+            <td>{{s.city}}</td>
+            <td>{{s.batch}}</td>
+        </tr>
+    </tbody>
+</table>

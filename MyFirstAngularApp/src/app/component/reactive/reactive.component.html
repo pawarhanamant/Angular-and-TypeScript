@@ -1,0 +1,90 @@
+<p>reactive works!</p>
+<form [formGroup]="myForm" (ngSubmit)="SubmitingFrom()">
+    <div>
+        <label>First Name</label>
+        <input type="text" formControlName="firstName">
+        <span class="text-danger" *ngIf="myForm.controls['firstName'].touched && 
+        myForm.controls['firstName'].errors?.['required']">plz enter first name</span>
+
+        <span class="text-danger" *ngIf="myForm.controls['firstName'].touched &&
+         myForm.controls['firstName'].errors?.['minlength']">first Name is 2 Character</span>
+
+    </div>
+    <br>
+    <div>
+        <label>Last Name</label>
+        <input type="text" formControlName="lastName">
+        <span class="text-danger" *ngIf="myForm.controls['lastName'].touched && 
+        myForm.controls['lastName'].errors?.['required']">plz enter last name</span>
+
+    </div>
+    <br>
+    <div>
+        <label>Email</label>
+        <input type="text" formControlName="Email">
+    </div>
+    <br>
+    <div formGroupName="address">
+        <h1>Address</h1>
+        <div>
+            <label>Landmarc</label>
+            <input type="text" formControlName="landmarc">
+        </div>
+        <br>
+        <div>
+            <label>village</label>
+            <input type="text" formControlName="village">
+        </div>
+    </div>
+    <br>
+    <!-- <div formArrayName="relative">
+        <h1>Relatives</h1>
+
+        <div *ngFor="let relative of relatives.controls; let i = index" [formGroupName]="i">
+            <label>Name</label>
+            <input type="text" formControlName="name">
+            <label> Relations</label>
+            <select formControlName="realation">
+                <option value="father">father</option>
+                <option value="Mother">Mother</option>
+                <option value="wife">wife</option>
+                <option value="son">son</option>
+            </select>
+            <input type="button" value="remove relative" (click)="removerealtive(i)">
+        </div>
+        <input type="button" value="Add Relative" (click)="addreative()">
+    </div> -->
+
+     <div formArrayName="relative">
+  <h1>Relatives</h1>
+
+  <div *ngFor="let relative of relatives.controls; let i = index" [formGroupName]="i">
+    <label>Name</label>
+    <input type="text" formControlName="name">
+
+    <label>Relations</label>
+    <select formControlName="realation">
+      <option value="father">Father</option>
+      <option value="Mother">Mother</option>
+      <option value="wife">Wife</option>
+      <option value="son">Son</option>
+    </select>
+    <label>Mobile</label>
+    <input type="text" formControlName="mobile"><input type="button" value="remove relative" (click)="removerealtive(i)">
+  </div>
+
+  <input type="button" value="Add Relative" (click)="addreative()">
+</div>
+
+
+    <br>
+    <div>
+        <input type="submit" value=" save ">||
+        <input type="button" value="cleare" (click)="clearfrom()">||
+        <input type="button" value="Load" (click)="Loadfrom()">
+    </div>
+
+</form>
+<div>
+    {{myForm.value | json}}
+</div>

@@ -1,0 +1,14 @@
+<div>
+<p>hook-child works!</p>
+<p>parentcolor:{{colparent}}</p>
+name <input type="text"[(ngModel)]="parentproduct.Pname"> <br>
+  price <input type="text"[(ngModel)]="parentproduct.price">
+
+<ul>
+    <li *ngFor="let m of allmsage">
+      {{m}}
+    </li>
+</ul>
+<ng-content></ng-content>
+</div>
+

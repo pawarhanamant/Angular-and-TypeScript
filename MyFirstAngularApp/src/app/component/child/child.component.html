@@ -1,0 +1,10 @@
+<div>
+    
+    <p>Child Component</p>
+    <p> Counter value:{{counter}}</p>
+    <p> Data from Parent:{{parent}}</p>
+    <p> child Component data:{{child}}</p>
+    <input type="text"[(ngModel)]="child"(keyup)="sentdataTurant()"><br>
+    <br>
+    <input type="button" value="send data"(click)="sentdatatoparent()">
+</div>

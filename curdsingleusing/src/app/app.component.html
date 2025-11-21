@@ -1,0 +1,38 @@
+<h1> crude single page operations</h1>
+<h1>All users</h1>
+
+<table class="table table-bordered">
+  <thead>
+    <tr class="table-dark">
+      <th>userId</th>
+      <th>Name</th>
+      <th>city</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let user of users">
+      <td>{{user.userId}}</td><td>{{user.name}}</td><td>{{user.city}}</td>
+      <td><input type="button" value="Edit" class="btn btn-info btn-sm" (click)="editfun(user.userId)">|
+      <input type="button" value="Delete" class="btn btn-danger btn-sm" (click)="deletefun(user.userId,user.name)"></td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+    <td>
+      <input type="text"[(ngModel)]="user.userId"[readOnly]="IsEdit">
+    </td>
+    <td>
+      <input type="text" [(ngModel)]="user.name">
+    </td>
+    <td>
+      <input type="text" [(ngModel)]="user.city">
+    </td>
+    <td>
+      <input type="button" value="Add" class="btn btn-primary btn-sm" *ngIf="!IsEdit"(click)="addfun()">
+     <input type="button" value="Update" class="btn btn-success btn-sm" *ngIf="IsEdit" (click)="Updatefun(user.userId)">
+
+    </td>
+    </tr>
+  </tfoot>
+</table>
